@@ -1,4 +1,4 @@
-"""Write the one-line Friday force-push excuse for the judge."""
+"""Write the one-line Friday force-push excuse (153 chars) for the judge."""
 
 import os
 
